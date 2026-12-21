@@ -1,4 +1,4 @@
-<div>alinha="centro"
+<div>alinhar="centro"
 </div>
 ## Hi there 👋
 
