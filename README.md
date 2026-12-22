@@ -1,4 +1,4 @@
-<div alinhar="centro">
+<div alinhar= "centro">
 </div>
 
 
